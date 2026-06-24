@@ -1,0 +1,8 @@
+SELECT * FROM Movies;
+SELECT COUNT(*)
+FROM Movies;
+SELECT AVG(rating)
+FROM Movies;
+SELECT *
+FROM Movies
+ORDER BY rating DESC;
